@@ -1,0 +1,39 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T061458Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA base_data
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote base_data (12 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable MAX_DATE_SAS = 21459
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table rfm_raw created.
+NOTE: PROC SQL statement used.
+NOTE: PROC RANK data=rfm_raw out=Some("rfm_scored") groups=4
+
+
+NOTE: Read 8 rows from /tmp/work/r_8ac13a093d254f5297ef47cced74eddc/work/ea6e6363-7ac5-4622-95e8-994370d413ac/rfm_raw.avro.
+NOTE: Wrote /tmp/work/r_8ac13a093d254f5297ef47cced74eddc/work/ea6e6363-7ac5-4622-95e8-994370d413ac/rfm_scored.avro (8 rows, 6 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rfm_final
+
+
+NOTE: Read 8 rows from rfm_scored.
+NOTE: Wrote rfm_final (8 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=rfm_final
+
+NOTE: PROC PRINT completed: 8 observations printed, 10 variables

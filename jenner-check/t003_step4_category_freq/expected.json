@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-14T16:27:25.868162+00:00",
+  "_captured_run_id": "r_23fa003199cb43ecae11c58f0ad7163c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table target_purchases created.",
+    "NOTE: Output dataset top_categories has 2 observations and 2 variables.",
+    "NOTE: PROC PRINT completed: 2 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

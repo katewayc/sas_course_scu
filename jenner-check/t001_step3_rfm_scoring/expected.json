@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-14T16:25:40.679900+00:00",
+  "_captured_run_id": "r_8ac13a093d254f5297ef47cced74eddc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Macro variable MAX_DATE_SAS = 21459",
+    "NOTE: Table rfm_raw created.",
+    "NOTE: Wrote rfm_final (8 rows, 10 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
