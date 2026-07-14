@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_step4_category_freq",
+  "source_file": "Step4_Analysis.sas",
+  "source_blob_sha": "77c6c99de7a66b7b0488d402de2868e0ca703b6c",
+  "source_commit": "521bc899a3351aca8ce829c5c56a8763445d2345",
+  "notes": "Target-segment category ranking: PROC SQL three-way join (inner + left) restricted to Target_Segment=1, PROC FREQ order=freq with out=, PROC PRINT obs=10, run verbatim. Mock rfm_final/base_data/products/translation supplied via autoexec. Output reproduces the repo's headline finding: bed_bath_table is the top category among repeat buyers."
+}

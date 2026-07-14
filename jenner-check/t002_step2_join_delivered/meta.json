@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_step2_join_delivered",
+  "source_file": "Step2_Cleaning_And_Merging.sas",
+  "source_blob_sha": "76dcab8f533d3fd84984a9142d264d62f88e9b4f",
+  "source_commit": "521bc899a3351aca8ce829c5c56a8763445d2345",
+  "notes": "PROC SQL two-inner-join base_data build with the order_status='delivered' filter, run verbatim. Mock orders/customers/items (Olist column shapes) supplied via autoexec in place of the Step1 PROC IMPORT output; 2 of 7 orders are non-delivered so the filter is exercised (5 rows survive). Added a closing PROC PRINT."
+}

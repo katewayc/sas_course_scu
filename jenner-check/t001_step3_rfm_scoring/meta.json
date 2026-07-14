@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_step3_rfm_scoring",
+  "source_file": "Step3_RFM_Calculation_And_Segmentation.sas",
+  "source_blob_sha": "7570511edad34f6bb2340100f9fe29fd04932130",
+  "source_commit": "521bc899a3351aca8ce829c5c56a8763445d2345",
+  "notes": "RFM core: PROC SQL aggregation (Recency/Frequency/Monetary per customer_unique_id) + PROC RANK groups=4 + DATA step F-score/Target_Segment logic, run verbatim. Mock base_data (12 rows, delivered-orders shape) supplied via autoexec in place of the Step2 output. Added a closing PROC PRINT so the scored table is visible."
+}

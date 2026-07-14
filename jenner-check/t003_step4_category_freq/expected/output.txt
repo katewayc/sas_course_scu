@@ -1,0 +1,15 @@
+                              高價值回購客 (Frequency >= 2) 最愛買的商品類別
+
+                                                   The FREQ Procedure
+
+product_category_name_english    Frequency
+-------------------------------------------
+bed_bath_table                           4
+furniture_decor                          2
+                              高價值回購客 (Frequency >= 2) 最愛買的商品類別
+
+
+  Obs  product_category_name_english  COUNT
+-----  -----------------------------  -----
+    1  bed_bath_table                     4
+    2  furniture_decor                    2

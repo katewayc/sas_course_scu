@@ -1,0 +1,8 @@
+                               Step2 base_data — delivered orders joined (mock sample)
+
+  Obs  order_id          order_date  customer_unique_id  product_id   price
+    1  ord_1001  01JAN2018:10:00:00  cust_a              prod_x       120.5
+    2  ord_1002  15MAR2018:09:30:00  cust_a              prod_y        89.9
+    3  ord_1003  02JUL2018:14:20:00  cust_b              prod_z         260
+    4  ord_1005  18AUG2018:16:45:00  cust_b              prod_w      310.75
+    5  ord_1007  30JUN2018:19:05:00  cust_e              prod_z         137
